@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: day16-app
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: day16-app
+  template:
+    metadata:
+      labels:
+        app: day16-app
+    spec:
+      containers:
+      - name: app-container
+        image: yourdockerhubusername/day16-devops-project:latest
+        ports:
+        - containerPort: 80
