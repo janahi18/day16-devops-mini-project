@@ -24,4 +24,4 @@ jobs:
       with:
         context: ./app
         push: true
-        tags: yourdockerhubusername/day16-devops-project:latest
+        tags: janahi/day16-devops-project:latest
